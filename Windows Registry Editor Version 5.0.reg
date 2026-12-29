@@ -1,0 +1,10 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\.btxt]
+@="BlasterTextFile"
+
+[HKEY_CLASSES_ROOT\BlasterTextFile]
+@="Blaster Text File"
+
+[HKEY_CLASSES_ROOT\BlasterTextFile\shell\open\command]
+@="\"C:\\Windows\\System32\\cmd.exe\" /c python \"%1\""
